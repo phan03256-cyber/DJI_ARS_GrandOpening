@@ -1,0 +1,260 @@
+{
+  "s0_navbar": {
+    "primaryTitle": "THANH ĐIỀU HƯỚNG",
+    "secondaryTitle": "Logo & Menu liên kết cuộn trang",
+    "logoText": "DJI ARS",
+    "logoImage": "/assets/s0_logo_brand_01.svg.png",
+    "menuItems": [
+      { "id": "tong-quan", "label": "Giới thiệu\nDJI ARS", "target": "#tong-quan" },
+      { "id": "minigame", "label": "Minigame \"CHẠM\"", "target": "#minigame" },
+      { "id": "khuyen-mai", "label": "Ưu Đãi Đặc Quyền", "target": "#khuyen-mai" },
+      { "id": "workshop", "label": "DJI Creators Workshop", "target": "#workshop" },
+      { "id": "dang-ky", "label": "Đăng ký", "target": "#dang-ky" }
+    ],
+    "ctaText": "Đăng ký trải nghiệm"
+  },
+  "s1_hero": {
+    "primaryTitle": "Cửa Hàng Ủy Quyền Chính Hãng Đầu Tiên Tại Việt Nam",
+    "secondaryTitle": "THE 1ST DJI AUTHORIZED RETAIL STORE IN VIETNAM",
+    "bgImage": "/assets/s1_hero_bg_02.jpg.jpg",
+    "slogan": "Hãy Sẵn Sàng. Chạm. Mở. Sáng Tạo.",
+    "targetDate": "2026-07-05T12:00:00+07:00",
+    "location": "Lầu 4, Saigon Centre, TP. HCM",
+    "eventDate": "05.07.2026",
+    "ctaLeft": { "label": "Đăng ký trải nghiệm ngay", "target": "#dang-ky" },
+    "ctaRight": { "label": "Tìm hiểu thêm", "target": "#tong-quan" }
+  },
+  "s2_overview": {
+    "primaryTitle": "HOT SPOT EXPERIENCE",
+    "secondaryTitle": "Chào mừng bạn đến với DJI ARS",
+    "bgBanner": "/assets/s2 review without text.jpg",
+    "description": "DJI ARS (Authorized Retail Store) - Cửa hàng Ủy quyền Chính hãng đầu tiên của DJI tại Việt Nam. Không chỉ là một điểm mua sắm, đây còn là không gian trải nghiệm chuẩn Flagship quốc tế 100% dành riêng cho cộng đồng sáng tạo Việt Nam.",
+    "bannerSubTitle": "SAIGON CENTRE PREMIUM OPENING",
+    "bannerTitle": "DJI ARS Saigon Centre",
+    "bannerDesc": "Cùng đón chờ sự kiện khai trương ngày 05/07/2026 để khám phá những đặc quyền dành riêng cho cộng đồng Fan DJI tại Việt Nam",
+    "bannerCta": "Đăng ký trải nghiệm ngay",
+    "cards": [
+      {
+        "id": "minigame-card",
+        "title": "Minigame \"CHẠM\"",
+        "image": "/assets/s2_card_minigame_02.png.jpg",
+        "link": "#minigame",
+        "badge": "Mini Challenge"
+      },
+      {
+        "id": "workshop-card",
+        "title": "DJI VIETNAM\nCREATORS WORKSHOP",
+        "image": "/assets/s2_card_workshop_08.jpg",
+        "link": "#workshop",
+        "badge": "Lớp Học Kỹ Năng"
+      },
+      {
+        "id": "register-card",
+        "title": "Ưu Đãi Đặc Quyền",
+        "image": "/assets/s2 card dk.jpg",
+        "link": "#khuyen-mai",
+        "badge": "Limited Gifts"
+      },
+      {
+        "id": "promo-card",
+        "title": "Đăng ký Trải nghiệm",
+        "image": "/assets/s2_card_register_04.png.jpg",
+        "link": "#dang-ky",
+        "badge": "Lầu 4 Saigon Centre"
+      }
+    ]
+  },
+  "s3_minigame": {
+    "primaryTitle": "MINI GAME & CƠ HỘI NHẬN SIÊU PHẨM DJI",
+    "secondaryTitle": "Từ 06/06 đến 29/06/2026",
+    "bgBanner": "/assets/regenerated_image_1780141488157.png.jpg",
+    "stepsTitle": "3 BƯỚC ĐƠN GIẢN ĐỂ THAM GIA MINIGAME RINH QUÀ DJI",
+    "deadlineText": "Hạn chót: Hết ngày 29/06/2026",
+    "termsTitle": "THỜI GIAN QUAY SỐ & THỂ LỆ CHƯƠNG TRÌNH",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "label": "CHẠM",
+        "desc": "Bạn đến trực tiếp khu vực Hoarding DJI tại Tầng L4 - TTTM Saigon Centre và nhấn nút tương ứng với điều bạn đang muốn \"manifest\" nhất trong năm nay."
+      },
+      {
+        "step": "Bước 2",
+        "label": "CHỤP",
+        "desc": "Selfie thật cá tính cùng con số may mắn vừa xuất hiện trên màn hình điện tử của Hoarding."
+      },
+      {
+        "step": "Bước 3",
+        "label": "QUÉT",
+        "desc": "Quét mã QR, gửi hình ảnh selfie đó vào phần bình luận dưới bài viết. Đừng quên gắn thêm bộ hashtag để chúng tôi không bị sót bài dự thi của bạn nha: #DJIVietnam #DJIARS #ChamMoSangTao #DJISaigonCentre"
+      }
+    ],
+    "prizes": [
+      {
+        "category": "Giải Đặc Biệt - Flycam Cao Cấp",
+        "name": "01 Máy Bay Không Người Lái DJI Lito X1",
+        "quantity": "1 giải",
+        "image": "/assets/Artboard 1.png",
+        "pdpLink": "https://djivietnam.com.vn/blogs/thong-tin-cong-nghe/ra-mat-dji-lito-x1-dji-lito-1-ky-nguyen-drone-thong-minh?srsltid=AfmBOoqlXGLkgscpWoeb-VLeGVWLATGszyaZYD4YmjQUdw0UYUaJJWwx"
+      },
+      {
+        "category": "Giải Nhất - Camera Hành Trình",
+        "name": "01 Camera Hành Động DJI Osmo Action 6",
+        "quantity": "2 giải",
+        "image": "/assets/Artboard 2.png",
+        "pdpLink": "https://djivietnam.com.vn/products/dji-osmo-action-6?srsltid=AfmBOootZXP0fsYiQ50kjW3Pjw9jGdxzH3ZWsdd7IfKof0rHvWqXeL8-"
+      },
+      {
+        "category": "Giải Nhì - Gimbal Chống Rung",
+        "name": "01 Gimbal Di Động Thông Minh DJI Osmo Mobile 8P",
+        "quantity": "3 giải",
+        "image": "/assets/Artboard 4.png",
+        "pdpLink": "https://djivietnam.com.vn/products/dji-osmo-mobile-8p"
+      },
+      {
+        "category": "Giải Ba - Pocket Camera",
+        "name": "01 Camera Đút Túi Vlog DJI Osmo Pocket 4",
+        "quantity": "1 giải",
+        "image": "/assets/Artboard 3.png",
+        "pdpLink": "https://djivietnam.com.vn/products/dji-osmo-pocket-4"
+      },
+      {
+        "category": "Giải Khuyến Khích - Micro Wireless",
+        "name": "01 Bộ Thu Âm Không Dây Cao Cấp DJI Mic Mini 2",
+        "quantity": "5 giải",
+        "image": "/assets/Artboard 5.png",
+        "pdpLink": "https://djivietnam.com.vn/products/dji-mic-mini-2"
+      }
+    ],
+    "merch": [
+      {
+        "name": "Túi Đựng Phụ Kiện DJI Tech Pouch",
+        "quantity": "50 giải",
+        "desc": "Nhiều ngăn tiện lợi chống thấm nước chính hãng.",
+        "image": "./assets/s3_merch_cablebag_07.png"
+      },
+      {
+        "name": "Túi Vải Canvas DJI Eco Tote Bag",
+        "quantity": "50 giải",
+        "desc": "Chất liệu thân thiện môi trường, tối giản, thời trang.",
+        "image": "./assets/s3_merch_totebag_08.png"
+      },
+      {
+        "name": "Set Sticker Sáng Tạo DJI Creator Stick",
+        "quantity": "100 giải",
+        "desc": "Set decal dán thiết bị siêu bền, cá tính cao.",
+        "image": ""
+      }
+    ],
+    "terms": [
+      "Tổng hợp bài tham dự từ ngày 06/06 đến ngày kết thúc minigame (dự kiến ngày 29/06/2026)",
+      "Tiến hành quay số may mắn và công bố danh sách khách hàng trúng giải trên Fanpage DJI Việt Nam vào ngày 30/06/2026",
+      "Quay thưởng minh bạch dựa trên mã số đăng ký trải nghiệm trực tiếp từ bảng Hoarding.",
+      "Mỗi khách hàng cá nhân chỉ nhận 1 giải thưởng lớn nhất xuyên suốt chương trình.",
+      "Sản phẩm trúng thưởng không có giá trị quy đổi sang tiền mặt.",
+      "BTC có quyền từ chối các lượt đăng ký trải nghiệm có dấu hiệu can thiệp kỹ thuật số."
+    ]
+  },
+  "s4_promo": {
+    "primaryTitle": "BÙNG NỔ ĐẶC QUYỀN KHAI TRƯƠNG",
+    "secondaryTitle": "Hàng trăm quà tặng đặc biệt chỉ có vào ngày khai trương đang đợi bạn đến khám phá. Đừng bỏ lỡ!",
+    "description": "Thời gian: 05/07/2026",
+    "keyVisual": "/assets/s4_promo_keyvisual_04.jpg",
+    "vouchers": [
+      {
+        "title": "DJI Air & Mini Series",
+        "discount": "Giảm Đến 30%",
+        "image": "/assets/s4_voucher_flycam_03.png.jpg"
+      },
+      {
+        "title": "DJI Osmo Pocket Series",
+        "discount": "Giảm Đến 30%",
+        "image": "/assets/s4_voucher_pocket_04.png.jpg"
+      },
+      {
+        "title": "DJI Osmo Action Series",
+        "discount": "Giảm Đến 30%",
+        "image": "/assets/s4_voucher_action_05.png.jpg"
+      },
+      {
+        "title": "DJI Osmo Mobile Series",
+        "discount": "Giảm Đến 30%",
+        "image": "/assets/s4_voucher_mobile_06.png.jpg"
+      },
+      {
+        "title": "DJI Romo Robot Vacuum",
+        "discount": "Giảm Đến 40%",
+        "image": "/assets/s4 voucher new.jpg"
+      }
+    ],
+    "timeline": {
+      "time": "20:30 ngày 05/07/2026",
+      "location": "Lầu 4, Saigon Centre, TP. HCM",
+      "rule": "Khi thanh toán hóa đơn mua DJI chính hãng tại showroom ngày 05/07/2026, thông tin khách hàng được hệ thống ghi nhận ngẫu nhiên vào đợt bốc thăm diễn ra trực tiếp vào 20:30 ngày 05/07/2026."
+    }
+  },
+  "s5_workshop": {
+    "primaryTitle": "DJI VIETNAM CREATORS WORKSHOP\nĐánh thức bản lĩnh sáng tạo trong bạn",
+    "secondaryTitle": "DJI VIETNAM CREATORS WORKSHOP",
+    "description": "DJI Vietnam Creators Workshop dành cho thành viên của cộng đồng DJI Vietnam Creators và tất cả những ai yêu thích hay đang hoạt động, làm việc trong lĩnh vực sáng tạo. Workshop là một trong những hoạt động thú vị của DJI ARS được tổ chức định kỳ, sẵn sàng chào đón bạn vào mỗi cuối tuần bắt đầu từ 05.07.2026.",
+    "banner": "/assets/s5 work shop.jpg",
+    "priorityBadge": "/assets/s5_priority_pass_badge_02.png.png",
+    "courseOptions": [
+      "Workshop DJI Creator Journey (19:00 - 20:30)"
+    ],
+    "tabs": [
+      {
+        "id": "d-day",
+        "label": "D-Day Workshop",
+        "time": "19:00 - 20:30 ngày 05/07/2026",
+        "title": "Workshop \"Lead. Don't follow - Đón đầu kỷ nguyên sáng tạo cùng DJI Osmo Pocket 4P\"",
+        "status": "Còn Nhận Đăng Ký (Phục vụ 30 Pax)",
+        "content": "Giữa vô vàn sự lựa chọn mới nổi, giá trị của người dẫn đầu là không thể thay thế. Workshop \"Lead, Don't Follow\" là không gian thực chiến độc quyền giúp bạn khai phá trọn vẹn quyền năng của DJI Osmo Pocket 4P ngay sau ngày ra mắt. Cơ hội bứt phá tư duy và đón đầu kỷ nguyên sáng tạo đỉnh cao!"
+      },
+      {
+        "id": "series",
+        "label": "Workshop Series hằng tuần",
+        "time": "Phát sóng các ngày thứ Bảy tiếp theo",
+        "title": "Kỹ Thuật Bay Drone Cao Độ & Dàn Dựng Video Storytelling",
+        "status": "Sắp mở đăng ký",
+        "content": "Khóa học miễn phí giáo trình thực nghiệm từ Học viện DJI chính quy cho nhóm nhiếp ảnh gia và quay phim bán chuyên nghiệp tại Sài Gòn."
+      }
+    ]
+  },
+  "s6_showroom": {
+    "primaryTitle": "ĐĂNG KÝ TRẢI NGHIỆM DJI ARS",
+    "secondaryTitle": "Trải nghiệm chuẩn Flagship quốc tế 100%",
+    "description": "Cơ hội trải nghiệm trực tiếp hệ sinh thái hành trình sáng tạo đỉnh cao. Nhận ngay quà lưu niệm độc quyền mang đậm dấu ấn DJI dành riêng cho những vị khách đăng ký sớm.",
+    "subDesc": "Mở showroom đón tiếp khách đăng ký trải nghiệm: 12:00 ngày 05.07.2026 | Lầu 4, Saigon Centre, TP.HCM.",
+    "productOptions": [
+      "Flycam & Drone Series (Mini, Air, Mavic)",
+      "Action Camera (Osmo Action Series)",
+      "Vlog Pocket Camera (Osmo Pocket Series)",
+      "Smartphone Stabilizer (Osmo Mobile Series)",
+      "Wireless Microphone (DJI Mic Series)",
+      "Gimbal Máy Quay Chuyên Nghiệp (Ronin Series)",
+      "Sản phẩm khác..."
+    ],
+    "image": "/assets/s6_showroom_gift_01.jpg.jpg",
+    "closingTitle": "Cảm ơn bạn đã đồng hành cùng DJI Việt Nam\ntrên hành trình khơi nguồn sáng tạo!",
+    "closingDesc": "Để không bỏ lỡ bất kỳ cập nhật nào về sự kiện khai trương, các chương trình ưu đãi độc quyền, cũng như các mẹo làm chủ thiết bị từ các chuyên gia, hãy nhấn theo dõi chúng tôi trên các kênh mạng xã hội chính thức nhé.",
+    "closingConnectLabel": "🌐 Kết nối cùng DJI by Global Vision tại đây:",
+    "socialLinks": [
+      {
+        "id": "facebook",
+        "name": "Fanpage DJI Việt Nam",
+        "url": "https://facebook.com/djivietnam.globalvision"
+      },
+      {
+        "id": "community",
+        "name": "DJI Vietnam Creators",
+        "url": "https://www.facebook.com/groups/djivietnamcreators.byglobalvision"
+      },
+      {
+        "id": "website",
+        "name": "Website",
+        "url": "https://djivietnam.com.vn/?srsltid=AfmBOoopEbbyyrpQ6gu5PiVqo--pvEEtJURrX2qKBgfo_CMAVXgAeUqG"
+      }
+    ],
+    "closingFooter": "Hẹn gặp lại bạn tại DJI ARS Saigon Centre vào ngày 05/07/2026!"
+  }
+}

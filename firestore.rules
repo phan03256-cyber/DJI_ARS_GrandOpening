@@ -1,0 +1,66 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && isEmailVerified() && (
+        request.auth.token.email == "phan03256@gmail.com"
+      );
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidRegistration(data) {
+      return data.keys().hasAll(['id', 'type', 'fullname', 'phone', 'email', 'detail', 'createdAt', 'synced']) &&
+             data.id is string && data.id.size() <= 128 &&
+             data.type is string && (data.type == 'Workshop' || data.type == 'Showroom') &&
+             data.fullname is string && data.fullname.size() <= 200 &&
+             data.phone is string && data.phone.size() <= 40 &&
+             data.email is string && data.email.size() <= 200 &&
+             data.detail is string && data.detail.size() <= 500 &&
+             data.socialLink is string && data.socialLink.size() <= 1000 &&
+             data.createdAt is string && data.createdAt.size() <= 100 &&
+             data.synced is bool;
+    }
+
+    match /registrations/{registrationId} {
+      allow create: if isValidId(registrationId) && 
+                       isValidRegistration(incoming()) && 
+                       incoming().id == registrationId;
+      
+      // Allow read/update/delete for any authenticated user with a verified email, or specific admin
+      allow read, delete: if isSignedIn() && isEmailVerified();
+      
+      allow update: if isSignedIn() && isEmailVerified() && 
+                       isValidRegistration(incoming()) &&
+                       incoming().id == existing().id;
+    }
+
+    match /admin_configs/{configId} {
+      allow read, write: if isAdmin();
+    }
+  }
+}

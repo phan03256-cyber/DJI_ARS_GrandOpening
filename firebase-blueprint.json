@@ -1,0 +1,56 @@
+{
+  "entities": {
+    "Registration": {
+      "title": "Registration",
+      "description": "User registration for workshop or showroom check-in",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Generated unique voucher or ticket code"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["Workshop", "Showroom"],
+          "description": "Category of registration"
+        },
+        "fullname": {
+          "type": "string",
+          "description": "User's full name"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Contact phone number"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "User email address"
+        },
+        "detail": {
+          "type": "string",
+          "description": "Selected workshop title or product of interest"
+        },
+        "socialLink": {
+          "type": "string",
+          "description": "Social media channel or personal portfolio"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Formatted local creation time"
+        },
+        "synced": {
+          "type": "boolean",
+          "description": "Whether the record has been synced to Google Sheets"
+        }
+      },
+      "required": ["id", "type", "fullname", "phone", "email", "detail", "createdAt", "synced"]
+    }
+  },
+  "firestore": {
+    "registrations/{registrationId}": {
+      "schema": "Registration",
+      "description": "Collection of all customer registrations across the landing page"
+    }
+  }
+}

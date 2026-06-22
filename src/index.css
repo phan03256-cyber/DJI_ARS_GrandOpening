@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mr+De+Haviland&family=Mrs+Saint+Delafield&family=Monsieur+La+Doulaise&family=Alex+Brush&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-black: #0B0B0F;
+  --color-matte-titanium: #14141C;
+  --color-cyber-cyan: #E5A93C;
+  --color-anodized-gold: #E5A93C;
+
+  --font-plus-jakarta: "Montserrat", sans-serif;
+  --font-inter: "Montserrat", sans-serif;
+  --font-caveat: "Montserrat", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-motherland: "Montserrat", sans-serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-mono: "Montserrat", sans-serif;
+
+  --shadow-glow-cyan: 0 0 20px rgba(229, 169, 60, 0.25);
+  --shadow-glow-cyan-hover: 0 0 30px rgba(229, 169, 60, 0.45);
+  --shadow-glow-gold: 0 0 20px rgba(229, 169, 60, 0.25);
+  --shadow-glow-gold-hover: 0 0 30px rgba(229, 169, 60, 0.45);
+}
+
+/* Base custom styles for scrollbar & layout */
+::selection {
+  background-color: var(--color-anodized-gold);
+  color: #000;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C1C26;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-anodized-gold);
+}
+
+/* Keyframe animations and helpers */
+@keyframes cyber-pulse {
+  0%, 100% {
+    opacity: 0.15;
+    box-shadow: 0 0 20px rgba(229, 169, 60, 0.15);
+  }
+  50% {
+    opacity: 0.35;
+    box-shadow: 0 0 35px rgba(229, 169, 60, 0.35);
+  }
+}
+
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+.glass-nav {
+  background: rgba(11, 11, 15, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glow-card-active {
+  box-shadow: 0 0 30px rgba(229, 169, 60, 0.3);
+  border-color: rgba(229, 169, 60, 0.35);
+}
+
+html, body, #root, button, input, select, textarea {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* offset for sticky navbar */
+  background-color: #0B0B0F;
+  color: #F3F4F6;
+  font-family: "Montserrat", sans-serif;
+}
+
+@keyframes shine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes gentle-flicker {
+  0%, 100% {
+    opacity: 0.98;
+    filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.15)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 28px rgba(255, 255, 255, 0.35)) drop-shadow(0 2px 10px rgba(255, 255, 255, 0.1));
+  }
+}
+
+@keyframes luxury-pulse-gold {
+  0%, 100% {
+    filter: drop-shadow(0 0 15px rgba(229, 169, 60, 0.15)) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.8));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 32px rgba(229, 169, 60, 0.6)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.25));
+    transform: scale(1.005);
+  }
+}
+
+.text-metallic-shimmer-silver {
+  background: linear-gradient(
+    90deg,
+    #7F8A99 0%,
+    #FFFFFF 25%,
+    #8A96A3 50%,
+    #FFFFFF 75%,
+    #7F8A99 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: shine 8s linear infinite, gentle-flicker 4s ease-in-out infinite;
+  display: inline-block;
+}
+
+.text-metallic-shimmer-gold {
+  background: linear-gradient(
+    90deg,
+    #C98A13 0%,
+    #FFF5D6 25%,
+    #E5A93C 50%,
+    #FFF5D6 75%,
+    #C98A13 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: shine 6s linear infinite, luxury-pulse-gold 3s ease-in-out infinite;
+  display: inline-block;
+}
+
