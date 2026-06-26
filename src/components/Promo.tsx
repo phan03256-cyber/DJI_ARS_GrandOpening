@@ -76,7 +76,7 @@ export default function Promo({ data }: PromoProps) {
                         </span>
                         <h4 className="font-plus-jakarta text-white uppercase leading-none tracking-tight flex flex-col gap-1.5">
                           <span className="text-[10px] md:text-xs font-bold text-gray-400 tracking-widest">
-                            ƯU ĐÃI ĐỘC QUYỀN LÊN ĐẾN
+                            CƠ HỘI SỞ HỮU ĐẶC QUYỀN LÊN ĐẾN
                           </span>
                           <span className="flex items-baseline gap-1 mt-1">
                             <span className="text-6xl sm:text-7xl md:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#E5A93C] via-[#FFB800] to-white tracking-tighter filter drop-shadow-[0_4px_20px_rgba(229,169,60,0.35)] leading-none">
